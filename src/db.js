@@ -2,7 +2,7 @@ export const products = [
     {
         "id": 1,
         "title": "EYEBOGLER Regular Fit Men's Cotton T-Shirt",
-        "description": "What does it feel like to witness climate change playing out in real-time? #notcool. Sound the alarm with our Women's Climate Change T-shirt, printed on organic cotton in our Carbon Neutral factory. Plus, when it's worn out you can send it back to us to be remade into something new. That's what real sustainability means to us.",
+        "description": "Premium quality cotton t-shirt with regular fit. Comfortable and breathable fabric perfect for everyday wear. Features a classic design that goes well with any casual outfit.",
         "img": "https://i.pinimg.com/originals/25/0d/a3/250da32c889b624849bf828ae2ece420.jpg",
         "amount": "200",
         "rating": "4.0"
@@ -10,7 +10,7 @@ export const products = [
       {
         "id": 2,
         "title": "RodZen - Men's Cotton Half Sleeve Regular Fit Striped T-Shirt",
-        "description": "What does it feel like to witness climate change playing out in real-time? #notcool. Sound the alarm with our Women's Climate Change T-shirt, printed on organic cotton in our Carbon Neutral factory. Plus, when it's worn out you can send it back to us to be remade into something new. That's what real sustainability means to us.",
+        "description": "Stylish striped t-shirt with half sleeves. Made from 100% cotton for maximum comfort. The striped pattern adds a trendy look while maintaining a professional appearance.",
         "img": "https://i.pinimg.com/564x/b9/83/a7/b983a7e4e9a4a05ee8ae8333f1c7b2d8.jpg",
         "amount": "300",
         "rating": "4.0"
@@ -18,7 +18,7 @@ export const products = [
       {
         "id": 3,
         "title": "U.S. POLO ASSN - Men's Solid Regular Fit Cotton Polo",
-        "description": "What does it feel like to witness climate change playing out in real-time? #notcool. Sound the alarm with our Women's Climate Change T-shirt, printed on organic cotton in our Carbon Neutral factory. Plus, when it's worn out you can send it back to us to be remade into something new. That's what real sustainability means to us.",
+        "description": "Classic polo shirt from U.S. POLO ASSN. Features a solid color design with a comfortable cotton blend. Perfect for both casual and semi-formal occasions with its timeless polo collar design.",
         "img": "https://i.pinimg.com/564x/55/82/bc/5582bc23ad7619f10f09d10141e7a6b9.jpg",
         "amount": "400",
         "rating": "4.0"
