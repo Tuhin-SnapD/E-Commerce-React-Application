@@ -14,7 +14,7 @@
   "devDependencies": {
     "json-server": "^0.17.4",
     "json-server-auth": "^2.1.0",
-    "puppeteer": "^24.15.0"
+    "puppeteer": "^26.1.0"
   },
   "scripts": {
     "start": "react-scripts start",
